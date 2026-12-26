@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, and cite the OpenNeuro dataset ds003944."
+title: "EEG Signal Analysis and Machine Learning Classification for First Episode Psychosis"
+type: software
+license: MIT
+date-released: 2026-12-26
+authors:
+  - family-names: Jain
+    given-names: Pari
+    affiliation: "School of Biosciences, Engineering and Technology, VIT Bhopal University"
+  - family-names: Thakur
+    given-names: Diya
+    affiliation: "School of Biosciences, Engineering and Technology, VIT Bhopal University"
+  - family-names: Thakur
+    given-names: Jaya
+    affiliation: "School of Biosciences, Engineering and Technology, VIT Bhopal University"
+  - family-names: Varghese
+    given-names: Alfrin S
+    affiliation: "School of Biosciences, Engineering and Technology, VIT Bhopal University"
+  - family-names: Choudhary
+    given-names: Harshwardhan
+    affiliation: "School of Biosciences, Engineering and Technology, VIT Bhopal University"
+  - family-names: Hussain
+    given-names: Afzal
+    affiliation: "School of Biosciences, Engineering and Technology, VIT Bhopal University"
+keywords:
+  - EEG
+  - first-episode psychosis
+  - alpha power
+  - machine learning
+  - data leakage
+  - leave-one-subject-out
+references:
+  - type: dataset
+    title: "EEG: First Episode Psychosis vs. Control Resting Task 1"
+    authors:
+      - family-names: Salisbury
+        given-names: Dean
+      - family-names: Seebold
+        given-names: Dylan
+      - family-names: Coffman
+        given-names: Brian
+    doi: 10.18112/openneuro.ds003944.v1.0.0
+    url: "https://openneuro.org/datasets/ds003944"
+    license: CC0-1.0

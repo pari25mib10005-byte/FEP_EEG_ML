@@ -1,0 +1,1 @@
+person-ID fingerprint test (window split, RandomForest): accuracy 0.637 vs chance 0.013 (77 persons) -> 49x chance

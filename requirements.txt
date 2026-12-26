@@ -1,0 +1,12 @@
+# Versions used for the reported results (Python 3.13)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.0
+xgboost==3.4.1
+matplotlib==3.11.1
+joblib==1.6.0
+mne==1.13.2
+mne-icalabel==0.10.0
+pybv==0.8.1
+torch==2.14.0   # backend for mne-icalabel's ICLabel model

@@ -1,0 +1,19 @@
+feature,comparison,n,cohen_d,p_mannwhitney
+posterior_alpha,FEP_unmedicated vs control,17,-0.5231561760133325,0.07470032969867522
+posterior_alpha,FEP_medicated vs control,28,-0.6190735962099695,0.0349916794348651
+posterior_alpha,medicated vs unmedicated FEP,28/17,-0.1001809866254699,0.699295928807816
+posterior_beta,FEP_unmedicated vs control,17,0.5424729265617506,0.15327631542676665
+posterior_beta,FEP_medicated vs control,28,0.887034262930701,0.003190883563195018
+posterior_beta,medicated vs unmedicated FEP,28/17,0.530017775300531,0.17084100532478186
+occipital__beta_relative,FEP_unmedicated vs control,17,0.5694417037865036,0.1238639086078165
+occipital__beta_relative,FEP_medicated vs control,28,0.8337651449920854,0.007616027516471741
+occipital__beta_relative,medicated vs unmedicated FEP,28/17,0.35914686277859137,0.36742928689132404
+parietal__beta_relative,FEP_unmedicated vs control,17,0.43747689593061506,0.17331377119857438
+parietal__beta_relative,FEP_medicated vs control,28,0.9185288012161277,0.001809182828185868
+parietal__beta_relative,medicated vs unmedicated FEP,28/17,0.6931002682369244,0.056398331899984847
+parietal__alpha_relative,FEP_unmedicated vs control,17,-0.5589567650493539,0.07470032969867522
+parietal__alpha_relative,FEP_medicated vs control,28,-0.6226830411973105,0.022630192009403045
+parietal__alpha_relative,medicated vs unmedicated FEP,28/17,-0.05699404467692189,0.7877609861434459
+occipital__alpha_relative,FEP_unmedicated vs control,17,-0.4753116099538432,0.10845486198155935
+occipital__alpha_relative,FEP_medicated vs control,28,-0.5984944413543692,0.02767816842515752
+occipital__alpha_relative,medicated vs unmedicated FEP,28/17,-0.13791532550189506,0.36742928689132404

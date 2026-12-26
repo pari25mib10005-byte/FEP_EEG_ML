@@ -1,0 +1,4 @@
+input=baseline model=LogisticRegression statistic=mean person bal-acc over 3 repeats observed=0.6222 null_mean=0.5004 null_sd=0.0654 null_95th=0.6108 n_perm=200 p=0.0299
+input=ica model=LogisticRegression statistic=mean person bal-acc over 3 repeats observed=0.5417 null_mean=0.5065 null_sd=0.0624 null_95th=0.6056 n_perm=200 p=0.2786
+input=eyeheart model=LogisticRegression statistic=mean person bal-acc over 3 repeats observed=0.5417 null_mean=0.4976 null_sd=0.0647 null_95th=0.5964 n_perm=200 p=0.2786
+input=ica_30hz model=LogisticRegression statistic=mean person bal-acc over 3 repeats observed=0.5443 null_mean=0.5098 null_sd=0.0608 null_95th=0.6076 n_perm=200 p=0.2836

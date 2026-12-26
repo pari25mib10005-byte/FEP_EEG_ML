@@ -1,0 +1,15 @@
+persons: 77 (FEP 47, control 30)  features: 13
+  std, variance, rms, delta_relative, theta_relative, alpha_relative, beta_relative, gamma_relative, log_delta_power_uV2, log_theta_power_uV2, log_alpha_power_uV2, log_beta_power_uV2, log_gamma_power_uV2
+
+LOSO logistic regression: bal-acc 0.592, AUC 0.609  -> running 5000 permutations ...
+  done in 15.4 min; null bal-acc mean 0.499, 95th pct 0.615; p(bal-acc) = 0.1020, p(AUC) = 0.0890
+
+alpha ~ FEP + age + sex  (5000 Freedman-Lane permutations each)
+         measure  n  adjusted_sd  ci_low  ci_high     p  p_hc3  p_permutation
+global_abs_alpha 77       -0.502  -0.946   -0.057 0.027  0.031          0.024
+global_rel_alpha 77       -0.499  -0.960   -0.037 0.035  0.041          0.034
+  post_abs_alpha 77       -0.557  -0.999   -0.115 0.014  0.016          0.014
+  post_rel_alpha 77       -0.549  -1.006   -0.092 0.019  0.022          0.022
+
+all results in one table: results/loso_alpha/report.md
+EXIT 0
